@@ -12,4 +12,5 @@ Dự án được thực hiện bởi nhóm thành viên:
 ## 📌 Giới Thiệu Dự Án
 **VLearn** là một giải pháp học tập thông minh sử dụng **AI Agent** để giúp học sinh, sinh viên và người đi làm tối ưu hóa quá trình tiếp thu kiến thức. Hệ thống tự động xử lý các tài liệu bài giảng (dưới dạng văn bản, tài liệu PDF, hoặc tệp âm thanh/video bài giảng), tóm tắt các nội dung cốt lõi và tự động sinh ra các bộ thẻ ghi nhớ (Flashcards) giúp ôn tập theo phương pháp lặp lại ngắt quãng (Spaced Repetition).
 
+Link docs: https://docs.google.com/document/d/1cDOP6i6XAwTANMWFSQKWByWyX7MlApe2rTxal-XrpdM/edit?usp=sharing
 ---
